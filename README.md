@@ -1,0 +1,2 @@
+# MOD-6-COUNTER
+MOD-6 COUNTER Verilog Project
